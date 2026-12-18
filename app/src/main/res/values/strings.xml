@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Tự Động Dịch</string>
+    <string name="service_desc">Đọc chữ trên màn hình, dịch chữ không phải tiếng Việt và hiển thị bản dịch đè lên vị trí gốc. Mọi thứ xử lý trên máy. Sản phẩm của SISO Interactive.</string>
+</resources>
